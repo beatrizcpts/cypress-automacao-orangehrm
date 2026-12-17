@@ -25,6 +25,22 @@ An End-to-End (E2E) test automation project built with **Cypress** and **JavaScr
 
 1. **Clone this repository:**
    ```bash
-  git clone https://github.com
+   git clone https://github.com
+   ```
 
+2. **Navigate to the project folder and install dependencies:**
+   ```bash
+   cd cypress-automacao-orangehrm
+   npm install
+   ```
+
+3. **Run the tests:**
+   * **Interactive Mode (Cypress Test Runner UI):**
+     ```bash
+     npx cypress open
+     ```
+   * **Headless Mode (CLI execution):**
+     ```bash
+     npx cypress run
+     ```
 
