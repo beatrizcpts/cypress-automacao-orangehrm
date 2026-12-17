@@ -1,28 +1,30 @@
-#  Automação de Testes E2E com Cypress — OrangeHRM
+#  End-to-End (E2E) Test Automation with Cypress — OrangeHRM
 
-Projeto de automação de testes *End-to-End* (E2E) desenvolvido com **Cypress** e **JavaScript** para validar os principais fluxos funcionais do sistema de gestão de recursos humanos **OrangeHRM**.
+An End-to-End (E2E) test automation project built with **Cypress** and **JavaScript** to validate core functional workflows of the **OrangeHRM** Human Resource Management system.
 
-* **Analista de QA:** Beatriz Costa Pontes
-* **Aplicação Testada:** [OrangeHRM Demo](https://orangehrmlive.com)
+* **QA Engineer:** Beatriz Costa Pontes
+* **Application Under Test (AUT):** [OrangeHRM Demo](https://orangehrmlive.com)
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
-* **Cypress** (Framework de automação E2E)
+##  Tech Stack & Tools
+* **Cypress** (E2E Test Automation Framework)
 * **JavaScript (ES6+)**
 * **Node.js & npm**
 
 ---
 
-##  Cenários Automatizados (`cypress/e2e/`)
-* **`login.cy.js`** — Validação de autenticação com credenciais válidas, campos obrigatórios e fluxos de logout.
-* **`ADMIN.cy.js`** — Testes funcionais do módulo de Administração.
-* **`PIMfuncionarios.cy.js`** — Validação dos fluxos de gestão e pesquisa de colaboradores (módulo PIM).
+##  Automated Test Suites (`cypress/e2e/`)
+* **`login.cy.js`** — Authentication validation (valid credentials, required field checks, and logout flows).
+* **`ADMIN.cy.js`** — Functional test scenarios for the Administration module.
+* **`PIMfuncionarios.cy.js`** — Employee management, search, and filtering workflows (PIM module).
 
 ---
 
-##  Como Executar o Projeto Localmente
+##  How to Run the Project Locally
 
-1. **Clonar o repositório:**
+1. **Clone this repository:**
    ```bash
-   git clone https://github.com
+  git clone https://github.com
+
+
