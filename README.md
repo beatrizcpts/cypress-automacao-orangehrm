@@ -1,3 +1,4 @@
+![Cypress Tests](https://github.com)
 #  End-to-End (E2E) Test Automation with Cypress — OrangeHRM
 
 An End-to-End (E2E) test automation project built with **Cypress** and **JavaScript** to validate core functional workflows of the **OrangeHRM** Human Resource Management system.
