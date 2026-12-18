@@ -79,18 +79,17 @@ describe('PIM Funcionarios', () => {
    })
 
   // Caso de teste: Pesquisa de funcionário na lista
-    it('Pesquisa de funcionário na lista', () => {
-        
-     cy.get(':nth-child(2) > .oxd-main-menu-item').click()
-     cy.get(':nth-child(2) > .oxd-input').click()
-     cy.get(':nth-child(2) > .oxd-input').type('5000')
-     cy.contains('.oxd-button--secondary', 'Search').click()
+   it('Pesquisa de funcionário na lista', () => {
+      
+    cy.get(':nth-child(2) > .oxd-main-menu-item').click()
+    cy.get('input[placeholder="Type for hints..."]').first().type('Carla_')
+    cy.contains('.oxd-button--secondary', 'Search').click()
 
-    // Assertions:
-      cy.contains('.oxd-text.oxd-text--span', 'Record Found').should('be.visible')
-      cy.url().should('contain', 'pim/viewEmployeeList')
-
-    })
+   // Assertions:
+    cy.contains('.oxd-text.oxd-text--span', 'Record Found').should('be.visible')
+    cy.url().should('contain', 'pim/viewEmployeeList')
+})  
+    
 
   // Caso de teste: Exclusão de funcionário da lista
    it('Exclusão de funcionário da lista', () => {
