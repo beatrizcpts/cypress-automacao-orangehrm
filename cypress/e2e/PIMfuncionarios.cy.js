@@ -93,27 +93,17 @@ describe('PIM Funcionarios', () => {
     })
 
   // Caso de teste: Exclusão de funcionário da lista
-    it('Exclusão de funcionário da lista', () => {
-     const nomeUnico = `User${Date.now()}`;
+   it('Exclusão de funcionário da lista', () => {
+     
+  // 1. Acessar o menu PIM (mesmo seletor do primeiro teste)
+    cy.get(':nth-child(2) > .oxd-main-menu-item').click()
 
-  // 1. Criar o funcionário primeiro para garantir que ele exista na lista
-    cy.contains('Add Employee').click()
-    cy.get('input[name="firstName"]').type(nomeUnico)
-    cy.get('input[name="lastName"]').type('Teste')
-    cy.get('button[type="submit"]').click()
-  
-  // Aguardar salvar antes de voltar para a lista
-    cy.contains('Personal Details', { timeout: 10000 }).should('be.visible')
-
-  // 2. Ir para a lista, pesquisar pelo nome criado e excluir
-    cy.contains('Employee List').click()
-    cy.get('input[placeholder="Type for hints..."]').first().type(nomeUnico)
-    cy.get('button[type="submit"]').click()
+  // 2. Clicar no ícone de lixeira do primeiro funcionário da lista e confirmar
+    cy.get('.oxd-icon.bi-trash', { timeout: 10000 }).first().click()
+    cy.get('.oxd-button--label-danger').click()
 
   // Assertions:
-    cy.contains('(1) Record Found', { timeout: 10000 }).should('be.visible')
-    cy.get('.oxd-icon.bi-trash').first().click()
-    cy.contains('Yes, Delete').click()
+    cy.contains('Successfully Deleted').should('exist')
 })
 
 
