@@ -94,27 +94,26 @@ describe('PIM Funcionarios', () => {
 
   // Caso de teste: Exclusão de funcionário da lista
     it('Exclusão de funcionário da lista', () => {
-      it('Exclusão de funcionário da lista', () => {
-  const nomeUnico = `User${Date.now()}`;
+     const nomeUnico = `User${Date.now()}`;
 
   // 1. Criar o funcionário primeiro para garantir que ele exista na lista
-  cy.contains('Add Employee').click()
-  cy.get('input[name="firstName"]').type(nomeUnico)
-  cy.get('input[name="lastName"]').type('Teste')
-  cy.get('button[type="submit"]').click()
+    cy.contains('Add Employee').click()
+    cy.get('input[name="firstName"]').type(nomeUnico)
+    cy.get('input[name="lastName"]').type('Teste')
+    cy.get('button[type="submit"]').click()
   
   // Aguardar salvar antes de voltar para a lista
-  cy.contains('Personal Details', { timeout: 10000 }).should('be.visible')
+    cy.contains('Personal Details', { timeout: 10000 }).should('be.visible')
 
   // 2. Ir para a lista, pesquisar pelo nome criado e excluir
-  cy.contains('Employee List').click()
-  cy.get('input[placeholder="Type for hints..."]').first().type(nomeUnico)
-  cy.get('button[type="submit"]').click()
+    cy.contains('Employee List').click()
+    cy.get('input[placeholder="Type for hints..."]').first().type(nomeUnico)
+    cy.get('button[type="submit"]').click()
 
   // Assertions:
-  cy.contains('(1) Record Found', { timeout: 10000 }).should('be.visible')
-  cy.get('.oxd-icon.bi-trash').first().click()
-  cy.contains('Yes, Delete').click()
+    cy.contains('(1) Record Found', { timeout: 10000 }).should('be.visible')
+    cy.get('.oxd-icon.bi-trash').first().click()
+    cy.contains('Yes, Delete').click()
 })
 
 
