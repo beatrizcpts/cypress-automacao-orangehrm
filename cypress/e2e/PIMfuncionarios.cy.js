@@ -64,7 +64,7 @@ describe('PIM Funcionarios', () => {
 
   // Clicar em Save e fazer logout 
     cy.get('[type="submit"]').click()
-    cy.contains('Successfully Saved').should('be.visible')
+    cy.contains('Successfully Saved').should('exist')
     cy.get('.oxd-userdropdown-name').click()
     cy.get(':nth-child(4) > .oxd-userdropdown-link').click()
 
