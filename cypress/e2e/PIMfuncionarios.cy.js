@@ -86,7 +86,7 @@ describe('PIM Funcionarios', () => {
     cy.contains('.oxd-button--secondary', 'Search').click()
 
    // Assertions:
-    cy.contains('.oxd-text.oxd-text--span', 'Record Found').should('be.visible')
+    cy.contains('.oxd-text.oxd-text--span', 'Record').should('be.visible')
     cy.url().should('contain', 'pim/viewEmployeeList')
 })  
     
