@@ -1,4 +1,4 @@
-![Cypress Tests](https://github.com)
+[![Cypress Tests](https://github.com/beatrizcpts/cypress-automacao-orangehrm/actions/workflows/main.yml/badge.svg)](https://github.com/beatrizcpts/cypress-automacao-orangehrm/actions/workflows/main.yml)
 #  End-to-End (E2E) Test Automation with Cypress — OrangeHRM
 
 An End-to-End (E2E) test automation project built with **Cypress** and **JavaScript** to validate core functional workflows of the **OrangeHRM** Human Resource Management system.
